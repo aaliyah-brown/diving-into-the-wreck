@@ -15,7 +15,7 @@ Text classifier and sentiment reader separating subliminal attitudes from overt 
 4. Case testing
 5. Comparison and visualization
 
-# Terminology
+## Terminology
 | Concept | Definition |
 |---|---|
 | Forum | A general discussion platform |
