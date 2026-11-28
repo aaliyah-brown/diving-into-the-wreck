@@ -5,12 +5,6 @@ It contains twelve key-value pairs.
 
 The data lives on [Zenodo](https://zenodo.org/records/4007913).
 
-A forum is a general discussion platform.
-
-A subreddit is community on Reddit that is united by a particular interest, hobby, ideology, or other cultural identity. Each subreddit is moderated and subject to unique rules.
-
-A thread is a themed conversation where Reddit community members discuss relevant ideas, reply to other comments, and upvote or downvote comments.
-
 The properties of `sentiment`, `agency`, and `subgroup` are derived from the initial 12 key-value pairs.
 
 ## Dictionary
