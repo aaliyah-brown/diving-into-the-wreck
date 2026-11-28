@@ -16,15 +16,17 @@ Text classifier and sentiment reader separating subliminal attitudes from overt 
 5. Comparison and visualization
 
 # Terminology
-Concept | Definition |
-Forum | A general discussion platform |
-Subreddit | A community on Reddit united by a particular interest, hobby, ideology, or other cultural identity; each subreddit is moderated and subject to unique rules |
-Thread | Themed conversation where community members discuss relevant ideas, reply to other comments, and upvote or downvote comments |
-Sentiment | Concepts and definitions of words and phrases, primarily based on syntax and independent of context |
-Semantics | Tone, emotion, and other implications derived from text |
-Agency | Level of control, self-determination, or autonomy; not to be confused with level of violence |
+| Concept | Definition |
+|---|---|
+| Forum | A general discussion platform |
+| Subreddit | A community on Reddit united by a particular interest, hobby, ideology, or other cultural identity; each subreddit is moderated and subject to unique rules |
+| Thread | Themed conversation where community members discuss relevant ideas, reply to other comments, and upvote or downvote comments |
+| Sentiment | Concepts and definitions of words and phrases, primarily based on syntax and independent of context |
+| Semantics | Tone, emotion, and other implications derived from text |
+| Agency | Level of control, self-determination, or autonomy; not to be confused with level of violence |
 
 ## Repository structure
+```text
 diving-into-the-wreck/
 │
 ├── data/
@@ -42,3 +44,4 @@ diving-into-the-wreck/
 │
 ├── README.md
 └── SPEC.md
+```
