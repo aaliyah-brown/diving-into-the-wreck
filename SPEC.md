@@ -3,12 +3,6 @@
 ## Goal and user
 This program examines forum posts within the Reddit manosphere. Each post will be classified into an agency level depending on the subcommunity in which it lives. Then, each post will be labeled as subliminally harmful or overtly threatening. The end goal is to accurately perform sentiment analysis by identifying keywords and key phrases that signal distinct, unambiguous indicators. 
 
-## Analytical goals
-1. Quantify lingual toxicity by creating quantitative metrics.
-2. Differentiate between overt and latent semantic patterns across subgroups.
-3. Compare semantic patterns between high-agency (pua_forum, red_pill_talk, the_attraction) and low-agency (avfm, incels, love_shy, mgtow, rooshv) subgroups. 
-5. Compare toxicity between high-agency subgroups and passive subgroups.
-
 ## Input
 `avfm.ndjson` `incels.ndjson` `love_shy.ndjson` `mgtow.ndjson` `pua_forum.ndjson` `red_pill_talk.ndjson` `rooshv.ndjson` `the_atraction.ndjson` 
 
