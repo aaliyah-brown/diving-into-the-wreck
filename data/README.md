@@ -9,9 +9,9 @@ There are twelve key-value pairs.
 The properties of `sentiment`, `agency`, and `subgroup` are derived from the initial 12 key-value pairs.
 
 ## Dictionary
-| Key | Description | Type | Example |
+| Key | Value | Type | Example |
 |---|---|---|---|
-| author | usernamae | string | artlone |
+| author | username | string | artlone |
 | crawled_at | date and time of extrapolation | date/time | 2019-06-24 16:07:18.594158 |
 | date_post | date and time of post | date/time | 2015-11-20 20:49:46 |
 | id_post | Unique post identifier | integer | 17452 |
