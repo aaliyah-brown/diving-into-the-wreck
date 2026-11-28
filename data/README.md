@@ -18,8 +18,8 @@ The properties of `sentiment`, `agency`, and `subgroup` are derived from the ini
 |---|---|---|---|
 | author | usernamae | string | artlone |
 | crawled_at | date and time of extrapolation | date/time | 2019-06-24 16:07:18.594158 |
-| date_post | date and time of post | date/time | Temporal analysis |
-| id_post | Unique post identifier | String/Integer | 2015-11-20 20:49:46 |
+| date_post | date and time of post | date/time | 2015-11-20 20:49:46 |
+| id_post | Unique post identifier | integer | 17452 |
 | id_post_interaction | other posts quoting this post | list | [] |
 | joined_author | date author joined | date/time | 2014-07-01 00:00:00 |
 | links | external url within post | list | [["http","freebeacon.com","\/blog\/hillary-clinton-sting\/"]["http","freebeacon.com","\/blog\/hillary-clinton-sting\/"]] |
