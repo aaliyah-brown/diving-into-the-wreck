@@ -1,21 +1,20 @@
-# Spec: reddit.py
+# Spec
 
 ## Goal and user
-The program examines forum posts within the Reddit manosphere. Each post will be classified into an agency level depending on the subcommunity in which it lives. Then, each post will be labeled as subliminally harmful or overtly threatening. The main focus is to accurately perform sentiment analysis by identifying keywords and key phrases that signal uniquely unequivocal connotations. 
+This program examines forum posts within the Reddit manosphere. Each post will be classified into an agency level depending on the subcommunity in which it lives. Then, each post will be labeled as subliminally harmful or overtly threatening. The end goal is to accurately perform sentiment analysis by identifying keywords and key phrases that signal distinct, unambiguous indicators. 
 
 ### Analytical goals
-1. Quantify the level of lingual toxicity by creating quantitative metrics (post length, vocabulary count).
-
-2. Distinguish semantic patterns and attitudes (explicit vs. indirect violence) within subgroups.
-
-3. Compare toxicity between high-agency subgroups (PUA’s, red pill) and passive subgroups (MGTOW’s, incels).
+1. Quantify lingual toxicity by creating quantitative metrics.
+2. Differentiate between overt and latent semantic patterns across subgroups.
+3. Compare semantic patterns between high-agency (pua_forum, red_pill_talk, the_attraction) and low-agency (avfm, incels, love_shy, mgtow, rooshv) subgroups. 
+5. Compare toxicity between high-agency subgroups and passive subgroups.
 
 ## Input
-`reddit.ndjson` 
+`avfm.ndjson` `incels.ndjson` `love_shy.ndjson` `mgtow.ndjson` `pua_forum.ndjson` `red_pill_talk.ndjson` `rooshv.ndjson` `the_atraction.ndjson` 
 
 ## Output
-`redditclean.ndjson`: all original columns, plus `sentiment` and `agency`.
-A cleaned dataset and comparison displays to better contextualize the Reddit manosphere.
+- Cleaned datasets with original columns, plus `sentiment` and `agency`.
+- Comparative visualizations to contextualize the Reddit manosphere.
 
 ## Rules
 ### Sentiment categorization
