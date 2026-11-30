@@ -1,12 +1,6 @@
 ## Data
 
-The data sets captures hundreds of thousands of Reddit posts within anti-feminist forums capturing fifty-six subreddit communities and spanning from 2005 to 2018. 
-
-The data lives on [Zenodo](https://zenodo.org/records/4007913).
-
-There are twelve key-value pairs. 
-
-The properties of `sentiment`, `agency`, and `subgroup` are derived from the initial twelve key-value pairs.
+The data sets captures hundreds of thousands of Reddit posts within anti-feminist forums capturing fifty-six subreddit communities and spanning from 2005 to 2018. The data lives on [Zenodo](https://zenodo.org/records/4007913). The properties of `sentiment`, `agency`, and `subgroup` are derived from the initial twelve key-value pairs.
 
 ## Dictionary
 | Key | Value | Type | Example |
