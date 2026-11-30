@@ -6,7 +6,7 @@ The data lives on [Zenodo](https://zenodo.org/records/4007913).
 
 There are twelve key-value pairs. 
 
-The properties of `sentiment`, `agency`, and `subgroup` are derived from the initial 12 key-value pairs.
+The properties of `sentiment`, `agency`, and `subgroup` are derived from the initial twelve key-value pairs.
 
 ## Dictionary
 | Key | Value | Type | Example |
