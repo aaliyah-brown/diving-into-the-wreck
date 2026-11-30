@@ -1,7 +1,7 @@
 # diving-into-the-wreck
 Text classifier and sentiment reader separating subliminal attitudes from overt ones within text posts of the Reddit manosphere. The two main approaches are
 1. **Lexicon-based** (semantics): A manually assembled dictionary of vocabulary and phrases with definitions 
-2. **Machine learning-based** (pragmatics): Computational model that investigates for nuances like tone, sarcasm, humor, or implicature.
+2. **Machine learning-based** (pragmatics): Computational model that investigates nuances like tone, sarcasm, humor, and other implicature.
 
 ## Analytical goals
 1. Quantify lingual toxicity by creating quantitative metrics.
