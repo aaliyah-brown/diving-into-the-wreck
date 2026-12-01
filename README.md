@@ -31,8 +31,7 @@ diving-into-the-wreck/
 │
 ├── data/
 │   ├── README.md
-│   ├── raw/
-│   └── processed/
+│   └── raw/
 │
 ├── notebooks/
 │   ├── cleaning.ipynb
@@ -41,7 +40,7 @@ diving-into-the-wreck/
 │   └── analysis.ipynb
 │
 ├── outputs/
-│   ├── datasets/
+│   ├── cleanedsets/
 │   └── visualizations/
 │
 ├── README.md
