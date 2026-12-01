@@ -23,7 +23,7 @@ Text classifier and sentiment reader separating subliminal attitudes from overt 
 | Thread | Themed conversation where community members discuss relevant ideas, reply to other comments, and upvote or downvote comments |
 | Sentiment | Concepts and definitions of words and phrases, primarily based on syntax and independent of context |
 | Semantics | Tone, emotion, and other implications derived from text |
-| Agency | Level of control, self-determination, or autonomy spanning anywhere from complete helplessness (black pill) to complete control (red pill); not to be confused with level of violence |
+| Agency | Subgroup's general level of control, self-determination, or autonomy spanning anywhere from complete helplessness (black pill) to complete control (red pill); not to be confused with level of violence |
 
 ## Repository structure
 ```text
@@ -35,11 +35,13 @@ diving-into-the-wreck/
 │   └── processed/
 │
 ├── notebooks/
-│   ├── data_cleaning.ipynb
+│   ├── cleaning.ipynb
+│   ├── sentimentizer.ipynb
+│   ├── testing.ipynb
 │   └── analysis.ipynb
 │
 ├── outputs/
-│   ├── data_sets/
+│   ├── datasets/
 │   └── visualizations/
 │
 ├── README.md
