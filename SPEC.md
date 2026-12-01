@@ -49,9 +49,9 @@ To build `sentiment` column:
 Program must handle 25 MB to 12 GB of data without exceeding available system memory.
 
 ## In scope
-- Information only within `reddit.ndjson`.
+- Information only within `raw` folder.
 - Cleaned Reddit data for usability and clarity. 
-- Sentiment analysis only for`text_posts`.
+- Sentiment analysis only for `text_posts`.
 - Comparison of aggregate, not individual user, findings.
 
 ## Out of scope
