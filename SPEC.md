@@ -4,7 +4,7 @@
 This program examines forum posts within the Reddit manosphere. Each post will be classified into an agency level depending on the subcommunity in which it lives. Then, each post will be labeled as subliminally harmful or overtly threatening. The end goal is to accurately perform sentiment analysis by identifying keywords and key phrases that signal distinct, unambiguous indicators. 
 
 ## Input
-`avfm.ndjson` `incels.ndjson` `love_shy.ndjson` `mgtow.ndjson` `pua_forum.ndjson` `red_pill_talk.ndjson` `rooshv.ndjson` `the_atraction.ndjson` 
+`avfm.ndjson` `incels.ndjson` `love_shy.ndjson` `mgtow.ndjson` `pua_forum.ndjson` `red_pill_talk.ndjson` `rooshv.ndjson` `the_attraction.ndjson` 
 
 ## Output
 - Cleaned datasets with original columns, plus `sentiment` and `agency`.
