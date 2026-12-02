@@ -20,3 +20,6 @@ The data sets captures hundreds of thousands of Reddit posts within anti-feminis
 | sentiment | level of hostility used in text_post (subliminal, overt, undetermined, NaN)| string | |
 | agency | level of initiative that subcommunity tends to exhibit (high, low) | string | |
 | subgroup | subgroup of manosphere (avfm, incels, love_shy, mgtow, pua_forum, red_pill_talk, rooshv, the_attraction) | string | |
+
+## Lexicon
+The lexicon dictionary is derived from a [Harvard]([https://dataverse.harvard.edu/file.xhtml?fileId=10491464&version=4.0]) study on the online presence of incels.
