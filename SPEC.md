@@ -62,8 +62,12 @@ Program must handle 25 MB to 12 GB of data without exceeding available system me
 - Comparing individual Reddit users against other individuals.
 
 ## Pipeline architecture
-[Raw data sets] 
-   ├──► [TF-IDF / Word Embeddings] ──────────────────┐
-   │                                                 ├──► [Combined Feature Matrix] ──► [ML Classifier]
-   └──► [VADER + Custom Derogatory Lexicon] ─────────┘
-         (outputs: neg, compound, custom_word_count)
+```text
+                      ┌───► [ Text Vectorizer (TF-IDF / Embeddings) ] ────┐
+                      │                                                   │
+[ Raw Text Input ] ───┤                                                   ├───► [ Feature Matrix ] ───► [ ML Classifier ] ───► [ Prediction ]
+                      │                                                   │
+                      └───► [ Custom VADER Analyzer ] ────────────────────┘
+                             ├─ VADER Sentiment Scores (neg, compound)
+                             └─ Custom Lexicon Hit Count
+```
