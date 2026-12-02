@@ -60,3 +60,10 @@ Program must handle 25 MB to 12 GB of data without exceeding available system me
 - Determining motives, characteristics, or true identities of individual users. 
 - Tracking live updates or edits made to existing text posts. 
 - Comparing individual Reddit users against other individuals.
+
+## Pipeline architecture
+[Raw data sets] 
+   ├──► [TF-IDF / Word Embeddings] ──────────────────┐
+   │                                                 ├──► [Combined Feature Matrix] ──► [ML Classifier]
+   └──► [VADER + Custom Derogatory Lexicon] ─────────┘
+         (outputs: neg, compound, custom_word_count)
