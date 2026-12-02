@@ -1,7 +1,8 @@
 # diving-into-the-wreck
-Text classifier and sentiment reader separating subliminal attitudes from overt ones within text posts of the Reddit manosphere. The two main approaches are
-1. **Lexicon-based** (semantics): A manually assembled dictionary of vocabulary and phrases with definitions 
-2. **Machine learning-based** (pragmatics): Computational model that investigates nuances like tone, sarcasm, humor, and other implicature.
+Text classifier and sentiment reader separating subliminal attitudes from overt ones within text posts of the Reddit manosphere. The main approaches are
+1. **Lexicon-based** (semantics): A manually assembled dictionary of vocabulary and phrases with definitions.
+2. **VADER** (semantics): a lexicon analyzer designed to recognize connotation of social media posts.
+3. **RoBERTa** (pragmatics): NLP model that investigates nuances like tone, sarcasm, humor, and other implicature.
 
 
 | Sentiment | Definition |	Example |
