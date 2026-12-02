@@ -22,4 +22,4 @@ The data sets captures hundreds of thousands of Reddit posts within anti-feminis
 | subgroup | subgroup of manosphere (avfm, incels, love_shy, mgtow, pua_forum, red_pill_talk, rooshv, the_attraction) | string | |
 
 ## Lexicon
-The lexicon dictionary is derived from a [Harvard]([https://dataverse.harvard.edu/file.xhtml?fileId=10491464&version=4.0]) study on the online presence of incels.
+The lexicon dictionary is derived from a [Harvard](https://dataverse.harvard.edu/file.xhtml?fileId=10491464&version=4.0) study on the online presence of incels.
