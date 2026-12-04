@@ -14,10 +14,10 @@ This program examines forum posts within the Reddit manosphere. Each post will b
 ### Sentiment categorization
 
 The added column, `sentiment`, specifies whether content in `text_post` carries either `subliminal` or `overt` hostility.
-- `subliminal`: overlooked, indirect, or normalized remarks, jokes, stereotypes
-- `overt`: blatant, explicit, or offensive remarks, threats, generalizations
-- `unremarkable`: unclear sentiment within post
-- `neither`: no definite attitude
+- `subliminal`: overlooked, indirect, or normalized remarks, jokes, stereotypes.
+- `overt`: blatant, explicit, or offensive remarks, threats, generalizations.
+- `unremarkable`: unclear sentiment within post.
+- `neither`: no definite attitude.
 
 The added column, `agency`, denotes whether `subreddit` value matches either `subliminal` or `overt` hostility.
 - `subliminal`: captures the `subreddit` values of `incels`, `mgtow`, `love_shy`, `rooshv`, and `avfm`
@@ -30,18 +30,18 @@ To build `sentiment` column:
 2. Build unique lexicon dictionary of words and phrases with corresponding attitude.
 3. Identify textual patterns in data set.
 4. Examine accuracy of text classifier and adjust parameters accordingly.
-5. Missing values
+5. Missing values:
 - Duplicate values of `id_post` dropped
 - `NaN` and `unremarkable` values of `sentiment` dropped
 
 ## Requirements
 ### Functional requirements:
-- FR-01: Read in `reddit.ndjson` and verify presence of the fields `text_post`, `author`, and `subreddit`.
+- FR-01: Read in data and verify presence of the fields `text_post`, `author`, and `subreddit`.
 - FR 02: Prepare data by deriving new variables and removing duplicate, missing, or ambiguous text content.
 - FR-03: Peruse lexicon within each value of `text_post`, match lexicon to corresponding sentiment class, and display results. 
 
 ### Non-functional requirements:
-- NFR-01: Read in `reddit.ndjson` within ten minutes and return an error message for ingestion failure.
+- NFR-01: Read in data within ten minutes and return an error message for ingestion failure.
 - NFR-02: Preserve each value of `text_post` so that raw data is unchanged throughout data analysis.
 - NFR-03: Honor anonymity of each identifier of `user_id` and `author` and conceal user information from analysis.
    
@@ -62,12 +62,3 @@ Program must handle 25 MB to 12 GB of data without exceeding available system me
 - Comparing individual Reddit users against other individuals.
 
 ## Pipeline architecture
-```text
-                      ┌───► [ Text Vectorizer (TF-IDF / Embeddings) ] ────┐
-                      │                                                   │
-[ Raw Text Input ] ───┤                                                   ├───► [ Feature Matrix ] ───► [ ML Classifier ] ───► [ Prediction ]
-                      │                                                   │
-                      └───► [ Custom VADER Analyzer ] ────────────────────┘
-                             ├─ VADER Sentiment Scores (neg, compound)
-                             └─ Custom Lexicon Hit Count
-```
