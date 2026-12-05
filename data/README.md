@@ -24,3 +24,6 @@ The data sets captures hundreds of thousands of Reddit posts within anti-feminis
 ## Lexicon
 The custom lexicon dictionary is derived from a [Harvard](https://dataverse.harvard.edu/file.xhtml?fileId=10491464&version=4.0) study on the online presence of incels, an [Erasmus University Rotterdam](https://www.tandfonline.com/doi/full/10.1080/01639625.2026.2699916#d1e1076) study on language of dehumanization, and a [UN](https://www.unwomen.org/en/articles/glossary/glossary-the-manosphere) glossary.
 
+| Term | Variants | Definition | Category | Provenance |
+|---|---|---|---|
+| toilet | slur used to refer to women | dehumanization | Harvard |
