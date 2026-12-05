@@ -1,5 +1,5 @@
 # diving-into-the-wreck
-Text classifier and sentiment reader separating subliminal attitudes from overt ones within text posts of the Reddit manosphere. The three main approaches call upon:
+Text classifier and sentiment reader separating subliminal attitudes from overt ones within text posts of the Reddit manosphere. The three main approaches combines three tools:
 1. **Lexicon** (semantics): A custom dictionary of vocabulary and phrases that capture coded language. 
 2. **VADER** (semantics): A lexicon analyzer designed to recognize emotions and connotation within social media posts.
 3. **RoBERTa** (pragmatics): NLP model that investigates nuances like tone, sarcasm, humor, and other implicature.
@@ -33,7 +33,7 @@ Text classifier and sentiment reader separating subliminal attitudes from overt 
 | Thread | Themed conversation where community members discuss relevant ideas, reply to other comments, and upvote or downvote comments |
 | Sentiment | Concepts and definitions of words and phrases, primarily based on syntax and independent of context |
 | Semantics | Tone, emotion, and other implications derived from text |
-| Agency | Subgroup's general level of control, self-determination, or autonomy spanning anywhere from complete helplessness (black pill) to complete control (red pill); not to be confused with level of violence |
+| Agency | Subgroup ideology's general level of control, self-determination, or autonomy spanning anywhere from complete helplessness (black pill) to complete control (red pill); not to be confused with real life level of violence |
 
 ## Repository structure
 ```text
