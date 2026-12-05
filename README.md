@@ -1,7 +1,7 @@
 # diving-into-the-wreck
-Text classifier and sentiment reader separating subliminal attitudes from overt ones within text posts of the Reddit manosphere. The main approaches are
-1. **Lexicon-based** (semantics): A manually assembled dictionary of vocabulary and phrases with definitions. 
-2. **VADER** (semantics): A lexicon analyzer designed to recognize emotional connotation of social media posts.
+Text classifier and sentiment reader separating subliminal attitudes from overt ones within text posts of the Reddit manosphere. The three main approaches call upon:
+1. **Lexicon** (semantics): A custom dictionary of vocabulary and phrases that capture coded language. 
+2. **VADER** (semantics): A lexicon analyzer designed to recognize emotions and connotation within social media posts.
 3. **RoBERTa** (pragmatics): NLP model that investigates nuances like tone, sarcasm, humor, and other implicature.
 
 
