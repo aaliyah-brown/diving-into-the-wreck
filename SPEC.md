@@ -11,26 +11,16 @@ This program examines forum posts within the Reddit manosphere. Each post will b
 - Comparative visualizations to contextualize the Reddit manosphere discourse.
 
 ## Rules
-### Sentiment categorization
-The added column, `sentiment`, specifies whether content in `text_post` carries either `subliminal` or `overt` hostility.
-- `subliminal`: overlooked, indirect, or normalized remarks, jokes, stereotypes.
-- `overt`: blatant, explicit, or offensive remarks, threats, generalizations.
-- `unremarkable`: unclear sentiment within post.
-- `neither`: no definite attitude.
 
-The added column, `agency`, denotes whether `subreddit` value matches either `subliminal` or `overt` hostility.
-- `subliminal`: captures the `subreddit` values of `incels`, `mgtow`, `love_shy`, `rooshv`, and `avfm`
-- `overt`: captures `red_pill_talk`, `pua_forum`, and `the_attraction`
+### Classification process
+The results from each of the sentiment analysis tools are generalized into three broad categories: overt, subliminal, and ambiguous.
+The output variables from each analysis tool indicates one category:
 
-### Classification process 
-To build `sentiment` column:
-1. Drop missing and irrelevant observations within `text_post`.
-2. Build unique lexicon dictionary of words and phrases with corresponding attitude.
-3. Identify textual patterns in data set.
-4. Examine accuracy of text classifier and adjust parameters accordingly.
-5. Missing values:
-- Duplicate values of `id_post` dropped
-- `NaN` and `unremarkable` values of `sentiment` dropped
+| Sentiment category | Definition | `lexmatcher` condition | `envader` condition | `robertatizer` condition | 
+|---|---|---|---|---|
+| Overt | Explicitly demeaning, insulting, dehumanizing, or expressing hostility toward women; Direct gendered insults or explicit claims of female inferiority. | `expcount` > `impcount` | `vader_compound` ≤ -0.5 | `taskb` = 1. threats, plans to harm and incitement, `taskb` = 2. derogation |
+| Subliminal | Communicates negative assumptions, contempt, or gender-based hostility indirectly through implication, stereotypes, coded language, or rhetorical framing; Presenting women as inherently manipulative or incapable of rational decision-making. | `impcount` > `expcount` | -0.5 < `vader_compound` ≤ -0.05| `taskb` = 3. animosity, `taskb` = 4. prejudiced discussions |
+| Ambiguous | Discusses gender, relationships, or manosphere terminology without expressing derogatory meaning. Criticizing a particular dating trend without generalizing about women. Includes unclear sentiment | `ambcount` > `expcount` & `ambcount` > `impcount` | -0.05 < vader_com < 0.05 with vader_neg > 0.1 and vader_pos > 0.1 | `taskb_score` ≤ 0.5  |
 
 ## Requirements
 
@@ -75,7 +65,7 @@ To build `sentiment` column:
 | FT-3.2 | A lexicon address the server doesn't have | FileNotFoundError whose message mentions 404|
 
 ## Performance budget 
-Program must handle 5.93 GB of data in increments without exceeding available system memory.
+Program must handle 5.93 GB of data in increments without exceeding available system memory. Each stage saves its result to disk, so later stages never re-read the raw data.
 
 ## In scope
 - Information only within `raw` folder.
