@@ -24,7 +24,7 @@ Text classifier and sentiment reader separating subliminal attitudes from overt 
 | Thread | Themed conversation where community members discuss relevant ideas, reply to other comments, and upvote or downvote comments. |
 | Sentiment | Concepts and definitions of words and phrases, primarily based on syntax and independent of context. |
 | Semantics | Tone, emotion, and other implications derived from text. |
-| Agency | Subgroup ideology's general level of control, self-determination, or autonomy spanning anywhere from complete helplessness (black pill) to complete control (red pill); not to be confused with real life level of violence. |
+| Agency | Subgroup's general level of control, self-determination, or autonomy exhibited by its ideology, spanning anywhere from complete helplessness (black pill) to complete control (red pill); not to be confused with real life instances of violence commited by subgroup. |
 
 ## Repository structure
 ```
