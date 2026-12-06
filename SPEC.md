@@ -14,13 +14,14 @@ This program examines forum posts within the Reddit manosphere. Each post will b
 
 ### Classification process
 The results from each of the sentiment analysis tools are generalized into three broad categories: overt, subliminal, and ambiguous.
-The output variables from each analysis tool indicates one category:
 
-| Sentiment category | Definition | `lexmatcher` condition | `envader` condition | `robertatizer` condition | 
-|---|---|---|---|---|
-| Overt | Explicitly demeaning, insulting, dehumanizing, or expressing hostility toward women; Direct gendered insults or explicit claims of female inferiority. | `expcount` > `impcount` | `vader_compound` ≤ -0.5 | `taskb` = 1. threats, plans to harm and incitement, `taskb` = 2. derogation |
-| Subliminal | Communicates negative assumptions, contempt, or gender-based hostility indirectly through implication, stereotypes, coded language, or rhetorical framing; Presenting women as inherently manipulative or incapable of rational decision-making. | `impcount` > `expcount` | -0.5 < `vader_compound` ≤ -0.05| `taskb` = 3. animosity, `taskb` = 4. prejudiced discussions |
-| Ambiguous | Discusses gender, relationships, or manosphere terminology without expressing derogatory meaning. Criticizing a particular dating trend without generalizing about women. Includes unclear sentiment | `ambcount` > `expcount` & `ambcount` > `impcount` | -0.05 < vader_com < 0.05 with vader_neg > 0.1 and vader_pos > 0.1 | `taskb_score` ≤ 0.5  |
+There are strict conjugation and alternative conditions for the output from each analysis tool. At least two of the conditions must be true together. 
+
+| Sentiment | Definition | `lexmatcher`, `envader`, and `robertatizer` conditions | 
+|---|---|---|
+| Overt | Explicitly demeaning, insulting, dehumanizing, or expressing hostility toward women; Direct gendered insults or explicit claims of female inferiority. | `expcount` > `impcount` AND `vader_compound` ≤ -0.5 AND (`taskb` = 1. threats, plans to harm and incitement OR `taskb` = 2. derogation)|
+| Subliminal | Communicates negative assumptions, contempt, or gender-based hostility indirectly through implication, stereotypes, coded language, or rhetorical framing; Presenting women as inherently manipulative or incapable of rational decision-making. | `impcount` > `expcount` AND (`taskb` = 3. animosity OR (`taskb` = 4. prejudiced discussions) |
+| Ambiguous | Discusses gender, relationships, or manosphere terminology without expressing derogatory meaning. Criticizing a particular dating trend without generalizing about women. Includes unclear sentiment | `ambcount` > `expcount` AND `ambcount` > `impcount` |
 
 ## Requirements
 
