@@ -17,8 +17,6 @@ There are four main components to this project:
 4. Case testing.
 5. Comparison and visualization.
 
-Ultimately, each post receives one `sentiment` value, or none. If a post meets more than one rule, the order overt, then subliminal, then ambiguous decides. Overt and subliminal cannot both apply, so the order only matters for posts that are also ambiguous. A post that meets no rule has an empty `sentiment`.
-
 ## Terminology
 | Concept | Definition |
 |---|---|
