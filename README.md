@@ -41,6 +41,7 @@ diving-into-the-wreck/
 │
 ├── data/
 │   ├── README.md
+│   ├── complementary/
 │   └── raw/
 │
 ├── notebooks/
