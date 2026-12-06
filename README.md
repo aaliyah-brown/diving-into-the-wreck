@@ -52,8 +52,8 @@ diving-into-the-wreck/
 │   └── analysis.ipynb
 │
 ├── outputs/
-│   ├── cleanedsets/
-│   └── visualizations/
+│   ├── aggregate/
+│   └── visualization/
 │
 ├── README.md
 └── SPEC.md
