@@ -36,13 +36,23 @@ Text classifier and sentiment reader separating subliminal attitudes from overt 
 | Agency | Subgroup ideology's general level of control, self-determination, or autonomy spanning anywhere from complete helplessness (black pill) to complete control (red pill); not to be confused with real life level of violence |
 
 ## Repository structure
-```text
+```
 diving-into-the-wreck/
 │
 ├── data/
 │   ├── README.md
 │   ├── complementary/
+│   │   └── customlex.csv
+│   │
 │   └── raw/
+│       ├── avfm.ndjson
+│       ├── incels.ndjson
+│       ├── love_shy.ndjson
+│       ├── mgtow.ndjson
+│       ├── pua_forum.ndjson
+│       ├── red_pill_talk.ndjson
+│       ├── rooshv.ndjson
+│       └── the_attraction.ndjson
 │
 ├── notebooks/
 │   ├── cleaning.ipynb
