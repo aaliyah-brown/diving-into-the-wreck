@@ -4,15 +4,6 @@ Text classifier and sentiment reader separating subliminal attitudes from overt 
 2. **VADER** (semantics): A lexicon analyzer designed to recognize emotions and connotation within social media posts.
 3. **RoBERTa** (pragmatics): NLP model that investigates nuances like tone, sarcasm, humor, and other implicature.
 
-
-| Sentiment | Definition |	Example |
-|---|---|---|
-| Overt |	Explicitly demeaning, insulting, dehumanizing, or expressing hostility toward women. | Direct gendered insults or explicit claims of female inferiority. |
-| Subliminal | Communicates negative assumptions, contempt, or gender-based hostility indirectly through implication, stereotypes, coded language, or rhetorical framing. | Presenting women as inherently manipulative or incapable of rational decision-making. |
-| Ambiguous |	Discusses gender, relationships, or manosphere terminology without expressing derogatory meaning.	| Criticizing a particular dating trend without generalizing about women. |
-| Unintelligible | Unclear sentiment | |
-
-
 ## Analytical goals
 1. Quantify lingual toxicity by creating quantitative metrics.
 2. Differentiate between overt and latent semantic patterns across subgroups.
