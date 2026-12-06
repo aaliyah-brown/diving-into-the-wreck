@@ -13,4 +13,9 @@ This notebook completes three levels of sentiment analysis.
 - Reads `<forum>_clean.parquet` from `Downloads/cleaned`.
 - Reads in `customlex.csv` and adds `expcount`, `impcount`, and `ambcount`, each capturing the number of times a term of each subtlety level appears in `text_post`.
 - Performs [VADER](https://github.com/cjhutto/vadersentiment) sentiment analysis and adds `vader_neg`, `vader_neu`, `vader_pos`, and `vader_compound`, each scoring the degree of negative, neutral, positive, and overall connotation within `text_post`.
-- Deploys a [RoBERTa](https://huggingface.co/lct-rug-2022/edos-2023-baseline-roberta-base-label_category) model trained on the [EDOS](https://github.com/rewire-online/edos) data set and adds `taskb` with the model's top label for each post. Task B categorizes `text_post` into four groups: 1. threats, plans to harm and incitement, 2. derogation, 3. animosity, and 4. prejudiced discussions. 
+- Deploys a [RoBERTa](https://huggingface.co/lct-rug-2022/edos-2023-baseline-roberta-base-label_category) model trained on the [EDOS](https://github.com/rewire-online/edos) data set and adds `taskb` with the model's top label for each post. Task B categorizes `text_post` into four groups: 1. threats, plans to harm and incitement, 2. derogation, 3. animosity, and 4. prejudiced discussions.
+
+## testing.ipynb
+This notebook runs six unit tests and six functional tests.
+
+## visualization.ipynb
