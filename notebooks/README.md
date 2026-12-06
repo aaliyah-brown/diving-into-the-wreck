@@ -1,4 +1,4 @@
-## Overview
+# Overview
 Each of the four notebooks is dedicated to four steps: cleaning, sentiment analysis, testing, and data visualization.
 
 ## cleaning.ipynb
