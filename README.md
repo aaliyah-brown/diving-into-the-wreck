@@ -11,10 +11,13 @@ Text classifier and sentiment reader separating subliminal attitudes from overt 
 5. Compare toxicity between high-agency subgroups and passive subgroups.
 
 ## Methodology
-1. Data cleaning
-3. Sentiment analysis
-4. Case testing
-5. Comparison and visualization
+There are four main components to this project:
+1. Data cleaning.
+3. Sentiment analysis.
+4. Case testing.
+5. Comparison and visualization.
+
+Ultimately, each post receives one `sentiment` value, or none. If a post meets more than one rule, the order overt, then subliminal, then ambiguous decides. Overt and subliminal cannot both apply, so the order only matters for posts that are also ambiguous. A post that meets no rule has an empty `sentiment`.
 
 ## Terminology
 | Concept | Definition |
@@ -25,6 +28,13 @@ Text classifier and sentiment reader separating subliminal attitudes from overt 
 | Sentiment | Concepts and definitions of words and phrases, primarily based on syntax and independent of context. |
 | Semantics | Tone, emotion, and other implications derived from text. |
 | Agency | Subgroup's general level of control, self-determination, or autonomy exhibited by its ideology, spanning anywhere from complete helplessness (black pill) to complete control (red pill); not to be confused with real life instances of violence commited by subgroup. |
+
+### Limitations
+- Only the first 25% of each forum file is scored, in file order, so results describe that portion and are not a random sample.
+- Ambiguous lexicon terms are mostly common or community words, so `ambcount` reflects forum vocabulary more than hostility.
+- Task B was trained on a different data source and its F1 is about 0.58, so category labels are noisy.
+- Posts from the same thread or author are not independent. The intervals understate the real uncertainty, and a difference between agency groups is not a significance test.
+- The classification rules are fixed thresholds, not validated against hand-coded posts.
 
 ## Repository structure
 ```
