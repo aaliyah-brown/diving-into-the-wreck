@@ -18,4 +18,5 @@ This notebook completes three levels of sentiment analysis.
 ## testing.ipynb
 This notebook runs six unit tests and six functional tests.
 
-## visualization.ipynb
+## analysis.ipynb
+This notebook applies the sentiment rules to the data from `sentimentizer.ipynb`. 
