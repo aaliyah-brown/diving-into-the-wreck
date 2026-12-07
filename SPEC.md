@@ -84,16 +84,28 @@ Program must handle 5.93 GB of data in increments without exceeding available sy
 ## Pipeline architecture
 This activity diagram maps the flow of subsequent functions and the output that each component hands off.
 ```
-data/raw/*.ndjson  (GitHub repo, 8 files)
+data/raw/*.ndjson  (8 files, tracked with Git LFS)
         │  downloaded once, cached in raw_cache/
         ▼
-1. data_cleaning.ipynb ──► Downloads/cleaned/<subgroup>_clean.parquet
-        │  first 25% of rows, batches of 20,000
+notebooks/data_cleaning.ipynb ──► ~/Downloads/cleaned/<subgroup>_clean.parquet
+        │  first 25% of rows of each file, in file order
         ▼
-2. sentimentizer.ipynb ◄── data/complementary/customlex.csv  (GitHub repo)
-        └──► Downloads/scored/<subgroup>_scored.parquet
+notebooks/sentimentizer.ipynb ◄── data/complementary/customlex.csv
+        │                          (repo copy, GitHub only if missing)
+        └──► ~/Downloads/scored/<subgroup>_scored.parquet
+        │
         ▼
-3. aggregation + Streamlit dashboard  
+notebooks/analysis.ipynb      applies the overt / subliminal / ambiguous rules
+        ├──► output/<subgroup>_analyzed.parquet   scored columns + `sentiment`
+        │                                         (local only, git-ignored: has post text and usernames)
+        └──► output/aggregate/agg_*.parquet, agg_meta.json
+                                                  (counts only, committed to GitHub)
+        │
+        ▼
+output/dashboard.py           Streamlit dashboard, reads output/aggregate/
+        │
+        ▼
+Streamlit Community Cloud     public app deployed from the GitHub repo
 
-testing.ipynb  ──► loads the code from stage 2 and tests it
+notebooks/testing.ipynb  ──►  loads code from the sentimentizer stage and tests it
 ```
