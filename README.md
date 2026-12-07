@@ -27,7 +27,7 @@ There are four main components to this project:
 | Semantics | Tone, emotion, and other implications derived from text. |
 | Agency | Subgroup's general level of control, self-determination, or autonomy exhibited by its ideology, spanning anywhere from complete helplessness (black pill) to complete control (red pill); not to be confused with real life instances of violence commited by subgroup. |
 
-### Limitations
+## Limitations
 - Only the first 25% of each forum file is scored, in file order, so results describe that portion and are not a random sample.
 - Ambiguous lexicon terms are mostly common or community words, so `ambcount` reflects forum vocabulary more than hostility.
 - Task B was trained on a different data source and its F1 is about 0.58, so category labels are noisy.
