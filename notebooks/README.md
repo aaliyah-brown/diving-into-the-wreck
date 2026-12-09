@@ -16,7 +16,23 @@ This notebook completes three levels of sentiment analysis.
 - Deploys a [RoBERTa](https://huggingface.co/lct-rug-2022/edos-2023-baseline-roberta-base-label_category) model trained on the [EDOS](https://github.com/rewire-online/edos) data set and adds `taskb` with the model's top label for each post. Task B categorizes `text_post` into four groups: 1. threats, plans to harm and incitement, 2. derogation, 3. animosity, and 4. prejudiced discussions.
 
 ## testing.ipynb
-This notebook runs six unit tests and six functional tests.
+This notebook runs twelve tests and reports whether tests pass.
+- Runs six unit tests for each lexicon scorer using made-up text posts, in-memory files, and `StubClassifier`, which imitates EDOS RoBERTa.
+- Runs six functional to verify that pipeline ingests 25% of raw data from GitHub, maintains column structure, and adds new columns.
 
 ## analysis.ipynb
 This notebook applies the sentiment rules to the data from `sentimentizer.ipynb`. 
+- Reads scored parquet files from downloads and assigns `sentiment` value: `overt`, `subliminal`, `ambiguous`, or `NaN`.
+
+| Value | Conditions |
+|---|---|
+| `overt` | `expcount > impcount` AND `vader_compound <= -0.5` AND Task B is 1 or 2 |
+| `subliminal` | `impcount > expcount` AND Task B is 3 or 4 |
+| `ambiguous` | `ambcount > expcount` AND `ambcount > impcount` |
+
+- Evaluates posts with multiple sentiments in the priority order of `overt`, then `subliminal`, then `ambiguous`. 
+- Writes two output files:
+1. `output/<forum>_analyzed.parquet`: the scored columns plus `sentiment`, which are not committed to GitHub.
+2. `output/aggregate/`: small count tables per forum, per agency level and per Task B
+  category, plus a table of overlapping rules.
+
