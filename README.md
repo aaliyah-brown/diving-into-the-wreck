@@ -59,9 +59,8 @@ diving-into-the-wreck/
 │   ├── testing.ipynb
 │   └── analysis.ipynb
 │
-├── outputs/
-│   ├── aggregate/
-│   └── visualization/
+├── output/
+│   └── dashboard.py/
 │
 ├── README.md
 └── SPEC.md
