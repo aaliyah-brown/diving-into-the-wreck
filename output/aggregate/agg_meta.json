@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-12-09 15:23",
+  "sample_note": "Only the first part of each forum file was scored, in file order. This is not a random sample.",
+  "forums": [
+    "avfm",
+    "incels",
+    "love_shy",
+    "mgtow",
+    "pua_forum",
+    "red_pill_talk",
+    "rooshv",
+    "the_attraction"
+  ],
+  "rules": {
+    "overt_compound_max": -0.5,
+    "overt_taskb": [
+      1,
+      2
+    ],
+    "subliminal_taskb": [
+      3,
+      4
+    ]
+  }
+}

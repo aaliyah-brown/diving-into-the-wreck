@@ -1,1 +1,11 @@
 data/raw/reddit.ndjson
+output/*
+!output/aggregate/
+!output/dashboard.py
+!output/requirements.txt
+output_trial/
+raw_cache/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
