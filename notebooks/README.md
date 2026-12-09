@@ -1,5 +1,5 @@
 # Overview
-Each of the four notebooks is dedicated to four steps: cleaning, sentiment analysis, testing, and data visualization.
+Each of the four notebooks is dedicated to four steps: cleaning, preliminary sentiment analysis, case testing, and data visualization of aggregate scores.
 
 ## cleaning.ipynb
 This notebook primes the raw forum data.
