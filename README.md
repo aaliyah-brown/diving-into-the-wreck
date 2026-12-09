@@ -1,4 +1,6 @@
 # diving-into-the-wreck
+[Dashboard](https://diving-into-the-wreck-dashboard-bwfmabmut3ezl8etnrt5en.streamlit.app/)
+
 Text classifier and sentiment reader separating subliminal attitudes from overt ones within text posts of the Reddit manosphere. The three main approaches combines three tools:
 1. **Lexicon** (semantics): A custom dictionary of vocabulary and phrases that capture coded language. 
 2. **VADER** (semantics): A lexicon analyzer designed to recognize emotions and connotation within social media posts.
