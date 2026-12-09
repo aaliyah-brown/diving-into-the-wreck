@@ -1,5 +1,4 @@
-# diving-into-the-wreck
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://diving-into-the-wreck-dashboard-bwfmabmut3ezl8etnrt5en.streamlit.app/)
+# diving-into-the-wreck [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://diving-into-the-wreck-dashboard-bwfmabmut3ezl8etnrt5en.streamlit.app/)
 
 Text classifier and sentiment reader separating subliminal attitudes from overt ones within text posts of the Reddit manosphere. The three main approaches combines three tools:
 1. **Lexicon** (semantics): A custom dictionary of vocabulary and phrases that capture coded language. 
